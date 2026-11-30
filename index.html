@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Aleph Soluciones Gráficas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="wrap bar">
+            <a class="brand" href="#inicio">
+                <img class="aleph-logo" width="472" height="162" alt="Aleph Soluciones Gráficas"
+                    src="img/logo-aleph2.png.jpeg">
+            </a>
+
+            <button type="button" class="menu" aria-expanded="false" aria-controls="nav">
+                Menú
+            </button>
+
+            <nav class="nav" id="nav" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#clientes">Clientes</a>
+                <a href="maquinaria.html">Maquinaria</a>
+                <a class="button contact-button" href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="wrap hero-grid">
+                <div>
+                    <p class="eyebrow">Bienvenidos a Aleph</p>
+                    <h1>Imprimimos ideas,<br><em>conectamos personas.</em></h1>
+                    <p>
+                        Imprimimos libros, revistas, tarjetas y documentos de data variable con tecnología inkjet de
+                        alta producción.
+                    </p>
+                    <div class="actions">
+                        <a href="#servicios" class="button">Ver servicios</a>
+                        <a href="nosotros.html" class="button alt">Conocer Aleph</a>
+                    </div>
+                </div>
+
+                <figure class="photo photo--press">
+                    <img src="img/portada-xerox.jpeg" width="1259" height="724"
+                        alt="Prensa industrial Xerox instalada en la planta de impresión" fetchpriority="high">
+                    <figcaption>Impresión inkjet de alta producción</figcaption>
+                </figure>
+            </div>
+        </section>
+
+
+
+        <section class="section wrap" id="servicios">
+            <div class="intro rail-heading">
+                <h2>Nuestros servicios</h2>
+                <div class="rail-controls" aria-label="Desplazar servicios">
+                    <button type="button" data-rail="servicios" data-step="-1"
+                        aria-label="Ver servicios anteriores">‹</button>
+                    <button type="button" data-rail="servicios" data-step="1" aria-label="Ver más servicios">›</button>
+                </div>
+            </div>
+
+            <div class="services scroll-rail" id="rail-servicios" tabindex="0" role="region" aria-label="Servicios">
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-libros" aria-haspopup="dialog">
+                        <img src="img/servicios/libros.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de libros</strong>
+                            <span>Soluciones de impresión para publicaciones editoriales e institucionales.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
+                </article>
+
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-revistas" aria-haspopup="dialog">
+                        <img src="img/servicios/revistas.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de revistas</strong>
+                            <span>Producción de publicaciones periódicas y piezas editoriales.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
+                </article>
+
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-tarjetas" aria-haspopup="dialog">
+                        <img src="img/servicios/tarjetas.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de tarjetas</strong>
+                            <span>Piezas gráficas para la presentación y comunicación de tu empresa.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
+                </article>
+
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-data-variable"
+                        aria-haspopup="dialog">
+                        <img src="img/servicios/data-variable.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Impresión de data variable</strong>
+                            <span>Documentos impresos con información que cambia para cada destinatario.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
+                </article>
+
+                <article class="service-card">
+                    <button class="service-trigger" type="button" data-dialog="detalle-mensajeria"
+                        aria-haspopup="dialog">
+                        <img src="img/servicios/mensajeria.webp" alt="" width="512" height="384" loading="lazy">
+                        <span class="service-card__body">
+                            <strong>Servicio de mensajería digital</strong>
+                            <span>Envío de documentos personalizados al correo de cada destinatario.</span>
+                            <span class="service-card__cta">Ver detalle</span>
+                        </span>
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <section class="section company" id="clientes">
+            <div class="wrap">
+                <div class="intro rail-heading">
+                    <h2>Nuestros clientes</h2>
+                    <div class="rail-controls" aria-label="Desplazar clientes">
+                        <button type="button" data-rail="clientes" data-step="-1"
+                            aria-label="Ver clientes anteriores">‹</button>
+                        <button type="button" data-rail="clientes" data-step="1"
+                            aria-label="Ver más clientes">›</button>
+                    </div>
+                </div>
+
+                <div class="clients scroll-rail" id="rail-clientes" tabindex="0" role="region" aria-label="Clientes">
+                    <div class="client"><img src="img/clientes/bbva.png" alt="BBVA" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/reniec.jpg" alt="RENIEC" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Claro.jpg" alt="Claro" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/movistar.png" alt="Movistar" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/quavii.png" alt="Quavii" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Contugas.jpg" alt="Contugas" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Comas.png" alt="Comas" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Pueblo Libre.png" alt="Pueblo Libre" loading="lazy">
+                    </div>
+                    <div class="client"><img src="img/clientes/La Molina.jpg" alt="La Molina" loading="lazy"></div>
+                    <div class="client"><img src="img/clientes/Surco.jpg" alt="Surco" loading="lazy"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <dialog class="service-dialog" id="detalle-libros" aria-labelledby="titulo-libros">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/libros.webp" alt="Libros impresos y encuadernados" width="512" height="384"
+            loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-libros">Impresión de libros</h2>
+            <p>Soluciones de impresión para publicaciones editoriales e institucionales.</p>
+            <h3>Ejemplos</h3>
+            <p>Libros, manuales y materiales educativos.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20libros&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20libros.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-revistas" aria-labelledby="titulo-revistas">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/revistas.webp" alt="Revistas y catálogos impresos" width="512" height="384"
+            loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-revistas">Impresión de revistas</h2>
+            <p>Producción de publicaciones periódicas y piezas editoriales.</p>
+            <h3>Ejemplos</h3>
+            <p>Revistas, boletines y publicaciones internas.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20revistas&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20revistas.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-tarjetas" aria-labelledby="titulo-tarjetas">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/tarjetas.webp" alt="Tarjetas impresas" width="512" height="384" loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-tarjetas">Impresión de tarjetas</h2>
+            <p>Piezas gráficas para la presentación y comunicación de tu empresa.</p>
+            <h3>Ejemplos</h3>
+            <p>Tarjetas de presentación, credenciales e invitaciones.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20tarjetas&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20tarjetas.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-data-variable" aria-labelledby="titulo-data-variable">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/data-variable.webp" alt="Documentos impresos con datos variables" width="512"
+            height="384" loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-data-variable">Impresión de data variable</h2>
+            <p>Documentos impresos con información que cambia para cada destinatario.</p>
+            <h3>Ejemplos</h3>
+            <p>Recibos, estados de cuenta y cartas personalizadas.</p>
+            <p><a href="nosotros.html#flujo-data-variable">Ver el proceso de data variable</a></p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20impresi%C3%B3n%20de%20data%20variable&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20impresi%C3%B3n%20de%20data%20variable.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%3A%20%0D%0AFormato%20o%20dimensiones%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <dialog class="service-dialog" id="detalle-mensajeria" aria-labelledby="titulo-mensajeria">
+        <form method="dialog"><button class="dialog-close" aria-label="Cerrar detalle">×</button></form>
+        <img src="img/servicios/mensajeria.webp" alt="Documentos y correo electrónico" width="512" height="384"
+            loading="lazy">
+        <div class="dialog-body">
+            <h2 id="titulo-mensajeria">Servicio de mensajería digital</h2>
+            <p>Envío de documentos personalizados al correo de cada destinatario.</p>
+            <h3>Ejemplos</h3>
+            <p>Recibos, estados de cuenta y otras comunicaciones personalizadas.</p>
+            <a href="mailto:ventas@alephimpresiones.net?subject=Cotizaci%C3%B3n%20de%20servicio%20de%20mensajer%C3%ADa%20digital&amp;body=Hola%2C%20equipo%20de%20Aleph%3A%0D%0A%0D%0AQuisiera%20cotizar%20el%20servicio%20de%20servicio%20de%20mensajer%C3%ADa%20digital.%0D%0A%0D%0AEmpresa%3A%20%0D%0ACantidad%20de%20env%C3%ADos%3A%20%0D%0ATipo%20de%20documento%3A%20%0D%0AFecha%20requerida%3A%20%0D%0ADetalles%3A%20"
+                class="button">Solicitar cotización</a>
+        </div>
+    </dialog>
+
+    <footer class="footer site-footer" id="contacto">
+        <div class="wrap">
+            <div class="footer-columns">
+                <div>
+                    <h2>Contacto</h2>
+                    <p>Aleph Soluciones Gráficas</p>
+                </div>
+                <nav aria-label="Enlaces del pie de página">
+                    <a href="#inicio">Inicio</a><a href="nosotros.html">Nosotros</a>
+                    <a href="#servicios">Servicios</a><a href="#clientes">Clientes</a>
+                    <a href="maquinaria.html">Maquinaria</a>
+                </nav>
+                <dl class="contact-data">
+                    <div>
+                        <dt>Razón social</dt>
+                        <dd>Aleph Impresiones S.A.C.</dd>
+                    </div>
+                    <div>
+                        <dt>RUC</dt>
+                        <dd>20258078048</dd>
+                    </div>
+                    <div>
+                        <dt>Dirección</dt>
+                        <dd>Jr. Risso N.º 580, Lince, Lima</dd>
+                    </div>
+                    <div>
+                        <dt>Teléfono de contacto</dt>
+                        <dd>999 999 999</dd>
+                    </div>
+                    <div>
+                        <dt>Correo de ventas</dt>
+                        <dd>
+                            <a href="mailto:ventas@alephimpresiones.net">
+                                ventas@alephimpresiones.net
+                            </a>
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+            <section class="iso-section" aria-label="Nuestras Certificaciones">
+                <h3>Nuestras Certificaciones</h3>
+                <ul class="iso-list">
+                    <li><img src="img/iso/ISO 9001.avif" alt="ISO 9001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 14001.png" alt="ISO 14001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 37001.avif" alt="ISO 37001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 45001.png" alt="ISO 45001" loading="lazy"></li>
+                    <li><img src="img/iso/ISO 27001.webp" alt="ISO/IEC 27001" loading="lazy"></li>
+                </ul>
+            </section>
+        </div>
+    </footer>
+    <a class="button whatsapp" id="whatsapp" data-number="" aria-disabled="true"><span class="whatsapp-mark"
+            aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.5 11.8a8.5 8.5 0 0 1-12.8 7.4L4 20.2l1-3.6a8.5 8.5 0 1 1 15.5-4.8Z" />
+                <path
+                    d="M9 8.5c-.4-.7-1.4.2-1.3 1.2.4 2.4 2.6 4.6 5 5.4 1 .3 2 .1 2.5-.8l-2.1-1.3-.8.8c-1.4-.6-2.2-1.4-2.9-2.8l.7-.7Z" />
+            </svg></span></a>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
