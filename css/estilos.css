@@ -1845,3 +1845,13 @@ body .whatsapp-float {
     .flow-steps li:nth-child(6) { --demora: .60s; }
   }
 }
+
+/* Identidad compartida en la cabecera */
+.header .brand-pair { display: inline-flex; align-items: center; gap: clamp(5px, 1vw, 14px); flex-shrink: 0; }
+.brand-pair .aleph-logo { width: clamp(90px, 13vw, 148px); height: auto; }
+.brand-divider { width: 1px; height: 32px; background: #d9dfe4; }
+.brand-pair .tdi-logo { display: block; width: clamp(76px, 10vw, 101px); height: auto; filter: brightness(1.05); mix-blend-mode: multiply; }
+@media (min-width: 801px) and (max-width: 990px) {
+  .header .nav { gap: 12px; }
+  .header .bar { gap: 10px; }
+}
